@@ -55,7 +55,7 @@
       <visual name="belt_fixed_visual">
         <geometry>
           <mesh>
-            <uri>$(mesh_uri)</uri>
+            <uri>model://conveyor_belt/meshes/conveyor.dae</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -64,7 +64,7 @@
       <collision name="belt_fixed_collision">
         <geometry>
           <mesh>
-            <uri>$(mesh_uri)</uri>
+            <uri>model://conveyor_belt/meshes/conveyor.dae</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>

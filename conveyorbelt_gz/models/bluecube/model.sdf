@@ -4,7 +4,7 @@
   <model name="$(name)">
     <static>false</static>
 
-    <link name="RedCube">
+    <link name="blueCube">
 
       <pose>0 0 0 0 0 0</pose>
       <self_collide>false</self_collide>
@@ -21,27 +21,32 @@
         </inertia>
       </inertial>
 
-      <collision name="RedCube_collision">
+      <collision name="blueCube_collision">
 
         <pose>0 0 0 0 0 0</pose>
 
         <geometry>
-          <mesh>
-            <uri>$(mesh_uri)</uri>
-          </mesh>
+          <box>
+            <size>0.5 0.5 0.5</size> 
+          </box>
         </geometry>
 
       </collision>
 
-      <visual name="RedCube_visual">
+      <visual name="blueCube_visual">
 
         <pose>0 0 0 0 0 0</pose>
 
         <geometry>
-          <mesh>
-            <uri>$(mesh_uri)</uri>
-          </mesh>
+          <box>
+            <size>0.5 0.5 0.5</size> 
+          </box>
         </geometry>
+        <material>
+          <ambient>0.7 0.6 0.4 1</ambient>
+          <diffuse>0.7 0.6 0.4 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular> 
+        </material>
 
       </visual>
 

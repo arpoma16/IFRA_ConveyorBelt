@@ -18,9 +18,6 @@
   <depend>rclcpp</depend>
   <depend>conveyorbelt_msgs</depend>
 
-  <depend>ignition-gazebo6</depend>
-  <depend>ignition-math6</depend>
-  <depend>ignition-transport11</depend>
 
   <export>
     <build_type>ament_cmake</build_type>

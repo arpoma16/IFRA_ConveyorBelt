@@ -45,10 +45,11 @@ def generate_launch_description():
     
     # ***** GAZEBO ***** #   
     # DECLARE GAZEBO WORLD file:
+
     world_gz = os.path.join(
-        get_package_share_directory('ros2srrc_gz'),
+        get_package_share_directory('conveyorbelt_gz'),
         'worlds',
-        'ros2srrc_gz.sdf')
+        'conveyorbelt.world')
     # DECLARE Gazebo LAUNCH file:
     gzSIM = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
@@ -65,7 +66,7 @@ def generate_launch_description():
         package='ros_gz_bridge',
         executable='parameter_bridge',
         name='gz_spawn_service_bridge',
-        arguments=['/world/ros2srrc_GzWorld/create@ros_gz_interfaces/srv/SpawnEntity'],
+        arguments=['/world/default/create@ros_gz_interfaces/srv/SpawnEntity'],
         output='screen'
     )
     
