@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+<sdf version="1.8">
+
+  <model name="cubeGreen">
+    <static>false</static>
+
+    <link name="greenCube">
+
+      <pose>0 0 0 0 0 0</pose>
+      <self_collide>false</self_collide>
+
+      <inertial>
+        <mass>0.1</mass>
+        <inertia>
+          <ixx>0.000015</ixx>
+          <ixy>0.0</ixy>
+          <ixz>0.0</ixz>
+          <iyy>0.000015</iyy>
+          <iyz>0.0</iyz>
+          <izz>0.000015</izz>
+        </inertia>
+      </inertial>
+
+      <collision name="greenCube_collision">
+
+        <pose>0 0 0 0 0 0</pose>
+
+        <geometry>
+          <box>
+            <size>0.5 0.5 0.5</size>
+          </box>
+        </geometry>
+
+      </collision>
+
+      <visual name="greenCube_visual">
+
+        <pose>0 0 0 0 0 0</pose>
+
+        <geometry>
+          <box>
+            <size>0.5 0.5 0.5</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.2 0.8 0.2 1</ambient>
+          <diffuse>0.2 0.8 0.2 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+        </material>
+
+      </visual>
+
+    </link>
+
+    <!-- ObjectPose plugin (Gazebo Fortress system plugin) -->
+    <plugin name="ros2_objectpose_plugin" filename="libros2_objectpose_plugin.so">
+      <topic>cubeGreen/ObjectPose</topic>
+      <object_name>cubeGreen</object_name>
+    </plugin>
+
+  </model>
+</sdf>
