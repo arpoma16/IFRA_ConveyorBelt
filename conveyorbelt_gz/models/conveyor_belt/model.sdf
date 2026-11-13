@@ -148,7 +148,7 @@
 
     <plugin name="ros2_conveyorbelt_system" filename="libros2gz_conveyorbelt_system.so">
       <max_velocity>1.0</max_velocity>
-      <publish_rate>1000</publish_rate>
+      <publish_rate>5</publish_rate>
       <joint_name>belt_joint</joint_name>
       <lower_limit>0.0</lower_limit>
       <upper_limit>0.01</upper_limit>
